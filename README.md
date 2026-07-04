@@ -4,7 +4,7 @@
 
 ---
 
-## 🚀 Features
+##  Features
 
 - Pluggable providers: `OpenAI` and `Ollama`
 - Persistent SQLite chat history per session
@@ -16,7 +16,7 @@
 
 ---
 
-## 📦 Project Structure
+##  Project Structure
 
 - `app.py` — app launcher
 - `bot.py` — chat logic, UI layout, streaming callbacks
@@ -31,7 +31,7 @@
 
 ---
 
-## 🛠️ Setup
+##  Setup
 
 1. Clone the repository:
 
@@ -58,7 +58,7 @@ python app.py
 
 ---
 
-## 🔧 Environment Variables
+##  Environment Variables
 
 Use `.env` to configure these values:
 
@@ -81,7 +81,7 @@ Use `.env` to configure these values:
 
 ---
 
-## 🧪 Testing
+##  Testing
 
 Run unit tests with:
 
@@ -91,7 +91,7 @@ pytest
 
 ---
 
-## 🐳 Docker Deployment
+##  Docker Deployment
 
 Build the Docker image:
 
@@ -113,7 +113,7 @@ docker run --rm -p 7860:7860 \
 
 ---
 
-## ✅ CI / GitHub Actions
+##  CI / GitHub Actions
 
 The repository includes a workflow that runs on every push. It performs:
 
@@ -123,7 +123,7 @@ The repository includes a workflow that runs on every push. It performs:
 
 ---
 
-## 📝 Moderation & Logging
+##  Moderation & Logging
 
 - Input is scanned for prompt injection patterns
 - Generated text is scanned for disallowed content
@@ -131,7 +131,7 @@ The repository includes a workflow that runs on every push. It performs:
 
 ---
 
-## 💡 Notes
+##  Notes
 
 - Keep secrets out of source control.
 - Use `.env` or environment variables for sensitive values.
